@@ -1,80 +1,80 @@
 {
-  "asOf": "2026-12-23",
-  "generatedAt": "2026-12-24T07:00:26.451Z",
+  "asOf": "2026-12-24",
+  "generatedAt": "2026-12-25T07:22:19.470Z",
   "capitalBase": 1000000,
   "universeCount": 66,
   "risk": {
     "spyAboveMA200": true,
-    "spyPrice": 734.4400024414062,
-    "spyMA200Adj": 732.49,
-    "ddFromHigh": -0.0542
+    "spyPrice": 740.22998046875,
+    "spyMA200Adj": 732.85,
+    "ddFromHigh": -0.0468
   },
   "circuit": {
-    "mom3y": 0.8476,
-    "spy3y": 0.6123,
-    "excess": 0.2353,
+    "mom3y": 1.3508,
+    "spy3y": 0.6152,
+    "excess": 0.7356,
     "momentumWeight": 0.2,
     "status": "正常满仓"
   },
   "momentum": [
     {
       "ticker": "KO",
-      "price": 93.59,
-      "mom": 0.3664,
-      "volRatio": 1.1
+      "price": 94.07,
+      "mom": 0.3801,
+      "volRatio": 1.09
+    },
+    {
+      "ticker": "SBUX",
+      "price": 106.66,
+      "mom": 0.3026,
+      "volRatio": 1.06
     },
     {
       "ticker": "COST",
-      "price": 1046.57,
-      "mom": 0.2733,
-      "volRatio": 1.07
+      "price": 1051.81,
+      "mom": 0.2725,
+      "volRatio": 1.06
     },
     {
       "ticker": "TXN",
-      "price": 293.7,
-      "mom": 0.6782,
-      "volRatio": 1.04
+      "price": 293.69,
+      "mom": 0.6946,
+      "volRatio": 1.03
     },
     {
       "ticker": "CSCO",
-      "price": 131.09,
-      "mom": 0.7093,
+      "price": 133.23,
+      "mom": 0.7393,
       "volRatio": 1.03
     },
     {
       "ticker": "INTC",
-      "price": 58,
-      "mom": 0.5947,
-      "volRatio": 1.02
+      "price": 57.07,
+      "mom": 0.57,
+      "volRatio": 1.01
     },
     {
       "ticker": "JNJ",
-      "price": 256.17,
-      "mom": 0.2618,
-      "volRatio": 1.02
-    },
-    {
-      "ticker": "PG",
-      "price": 175.13,
-      "mom": 0.263,
+      "price": 257.76,
+      "mom": 0.2791,
       "volRatio": 1.01
     },
     {
       "ticker": "MRK",
-      "price": 137.88,
-      "mom": 0.3524,
+      "price": 138.86,
+      "mom": 0.3579,
       "volRatio": 0.99
     },
     {
       "ticker": "AMD",
-      "price": 487.62,
-      "mom": 1.2685,
+      "price": 481.1,
+      "mom": 1.2387,
       "volRatio": 0.95
     },
     {
-      "ticker": "AAPL",
-      "price": 342.43,
-      "mom": 0.2681,
+      "ticker": "VZ",
+      "price": 51.29,
+      "mom": 0.3703,
       "volRatio": 0.94
     }
   ],
@@ -83,7 +83,7 @@
       "key": "美股",
       "etf": "SPY",
       "weight": 0.3,
-      "price": 734.44
+      "price": 740.23
     },
     {
       "key": "动量",
@@ -95,31 +95,31 @@
       "key": "趋势",
       "etf": "DBMF",
       "weight": 0.15,
-      "price": 32
+      "price": 31.9
     },
     {
       "key": "国债",
       "etf": "IEF",
       "weight": 0.22,
-      "price": 90.75
+      "price": 90.73
     },
     {
       "key": "黄金",
       "etf": "GLD",
       "weight": 0.05,
-      "price": 331.31
+      "price": 332.44
     },
     {
       "key": "A股",
       "etf": "ASHR",
       "weight": 0.025,
-      "price": 28.82
+      "price": 28.86
     },
     {
       "key": "港股",
       "etf": "FXI",
       "weight": 0.025,
-      "price": 31.52
+      "price": 31.77
     },
     {
       "key": "现金",
